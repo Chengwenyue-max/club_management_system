@@ -1,0 +1,30 @@
+PASS  登录校验  错误密码拦截，正确密码登录成功
+PASS  多社团独立数据  青禾社团 林悦 / 指导老师 吴教授，数据独立
+PASS  渲染 dashboard  2321 字符
+PASS  渲染 members  417 字符
+PASS  渲染 repos  488 字符
+PASS  渲染 roles  1003 字符
+PASS  渲染 achievements  717 字符
+PASS  渲染 events  593 字符
+PASS  渲染 projects  389 字符
+PASS  渲染 mentors  308 字符
+PASS  渲染 chat  500 字符
+PASS  渲染 notifications  228 字符
+PASS  渲染 audit  377 字符
+PASS  成员星图 → 个人主页  13 个节点，个人主页字段齐全
+PASS  M1 学号唯一校验  重复学号被拒绝
+PASS  M1 新增成员与留痕  历史 2 条
+PASS  M2 开源项目全员上传与浏览  无职务成员可上传、可浏览全部项目，上传即开源
+PASS  M3 财务兼任冲突拦截  冲突被标记并将在审批时阻断
+PASS  M4 证明必填校验  缺少证明被拒绝
+PASS  M5 报名与签到  签到写入成功
+PASS  M6 看板卡片流转  todo 2 → 1
+PASS  M11 全员群与骨干群权限  全员可发言 / 骨干群拦截 / 最高权限可置顶
+PASS  M11 换届自动更新骨干群  会长 m1→m6，骨干群自动重算并发送系统消息
+PASS  M8 概览与详情跳转  概览字段齐全，项目申请与活动报名可用
+PASS  M9 订阅与退订  非必要可退订，强制订阅锁定
+PASS  M10 导出权限判定  按钮已禁用
+PASS  审计日志只增不改  7 → 8，无删除入口
+PASS  布局无横向溢出 @1366  body=1366, content=1122/1122
+PASS  布局无横向溢出 @1024  body=1024, content=780/780
+PASS  窄屏截图 1024×768  已保存

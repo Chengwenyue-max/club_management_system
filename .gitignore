@@ -1,0 +1,13 @@
+site/
+site2/
+dist/
+ppt-assets/
+社小帮汇报/
+Web作业汇报/
+tests/shots/
+images/*.png
+images/真实*.png
+*.tmp
+~$*.pptx
+.DS_Store
+node_modules/
